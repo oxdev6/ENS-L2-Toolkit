@@ -1,0 +1,39 @@
+{
+  "name": "@ens-l2-toolkit/core",
+  "version": "0.1.0",
+  "description": "Core SDK for ENS name resolution and management across Layer 2 rollups",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src --ext .ts",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "ens",
+    "ethereum",
+    "layer2",
+    "l2",
+    "optimism",
+    "base",
+    "resolver",
+    "sdk"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.9.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.8",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "typescript": "^5.3.3"
+  },
+  "peerDependencies": {
+    "ethers": "^6.0.0"
+  }
+}
+

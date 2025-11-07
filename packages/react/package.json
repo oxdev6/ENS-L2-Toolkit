@@ -1,0 +1,38 @@
+{
+  "name": "@ens-l2-toolkit/react",
+  "version": "0.1.0",
+  "description": "React hooks for ENS + L2 Toolkit",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src --ext .ts,.tsx",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "ens",
+    "ethereum",
+    "react",
+    "hooks",
+    "layer2"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@ens-l2-toolkit/core": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/jest": "^29.5.8",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "typescript": "^5.3.3",
+    "react": "^18.2.0"
+  }
+}
+
